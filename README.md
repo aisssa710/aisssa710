@@ -30,7 +30,7 @@ I build machine learning models and turn them into practical AI applications, fr
  
 ### 🤖 LLM Applications & Agents
  
-- [**DocAgent**](https://github.com/aisssa710/docagent): Multi-agent document assistant built for Nuit de l'Info 2026. The system combines RAG, web search, and a historical fact-check and writing workflow behind a React interface. Team project; I built the frontend and prepared the demo.
+- [**DocAgent**](https://github.com/aisssa710/docagent): Multi-agent document assistant built for Nuit de l'Info 2026. The system combines RAG, web search, and a historical fact-check and writing workflow behind a React interface.
  
 - [**AI Notebook**](https://github.com/aisssa710/ai-notebook): Streamlit study tutor that answers questions grounded in the documents you upload. It retrieves relevant passages from a Chroma vector store and generates answers with Gemini through LangChain, with optional tool-using and multi-agent ("team") modes for more complex questions.
  
